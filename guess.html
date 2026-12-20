@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>猜數字小遊戲</title>
+
+  <style>
+    /* 全域設定 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 24px;
+
+      font-family: "Noto Sans TC", sans-serif;
+      background: #F5F0E7;
+      color: #67513D;
+    }
+
+    /* 主內容卡片 */
+    body::before {
+      content: "";
+      position: absolute;
+      width: 90%;
+      max-width: 520px;
+      height: 300px;
+      background: #FFFCF6;
+      border-radius: 24px;
+      box-shadow: 0 8px 30px rgba(103, 81, 61, 0.08);
+      z-index: -1;
+    }
+
+    /* 標題 */
+    h1 {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #67513D;
+      margin-bottom: 8px;
+    }
+
+    /* 說明文字 */
+    p {
+      font-size: 15px;
+      color: #897966;
+      line-height: 1.8;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+
+    /* 小提示 */
+    p:last-of-type {
+      font-size: 13px;
+      color: #AA9A86;
+    }
+
+    /* 文字選取 */
+    ::selection {
+      background: #D8C7AE;
+      color: #51402F;
+    }
+
+    /* 手機版 */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 26px;
+        letter-spacing: 1px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎯 猜數字小遊戲</h1>
+
+  <p>重新整理網頁就能再開始一次。</p>
+
+  <p>打開 Console（F12）可以看到遊戲紀錄喔！</p>
+
+  <p><a href="index.html"><em><strong>返回主頁🔙</strong></em></a></p>
+
+  <script src="guess.js"></script>
+
+</body>
+</html>
